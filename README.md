@@ -16,6 +16,8 @@ Build: `lake build`. If it compiles, every theorem below is checked.
 | `TradeLean/Compare.lean` | One good under USMCA vs CETA |
 | `TradeLean/Canada/` | All 225 public Canadian trade instruments, generated from `data/canada/agreements.json`, plus `Facts.lean` |
 | `TradeLean/Mexico/` | All 186 public Mexican trade instruments, generated from `data/mexico/agreements.json`, plus `Facts.lean` |
+| `TradeLean/UnitedStates/` | All 533 public US trade instruments, generated from `data/united-states/agreements.json`, plus `Facts.lean` |
+| `TradeLean/CrossCountry.lean` | Checks that separate country runs read shared agreements (USMCA, TRIPS, DSU) the same way |
 | `data/research/` | Research notes behind every record, with source URLs |
 
 Each `Agreement` record stores the value tests the agreement allows, its de minimis allowance, and how it cumulates inputs from other members. Every field cites its article in the official text.
