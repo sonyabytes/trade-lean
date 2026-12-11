@@ -14,6 +14,7 @@ Build: `lake build`. If it compiles, every theorem below is checked.
 | `TradeLean/UnitedStates.lean` | All 14 US FTAs in force |
 | `TradeLean/Partners.lean` | Canada vs US: partners, de minimis, thresholds |
 | `TradeLean/Compare.lean` | One good under USMCA vs CETA |
+| `TradeLean/Canada/` | All 225 public Canadian trade instruments, generated from `data/canada/agreements.json`, plus `Facts.lean` |
 | `data/research/` | Research notes behind every record, with source URLs |
 
 Each `Agreement` record stores the value tests the agreement allows, its de minimis allowance, and how it cumulates inputs from other members. Every field cites its article in the official text.
@@ -30,7 +31,11 @@ Each `Agreement` record stores the value tests the agreement allows, its de mini
 - `confidence := .medium` marks records where part of the official text could not be retrieved (CUKTCA, CIFTA, Canada–Indonesia, US–Bahrain).
 - The 2025–2026 US framework and "reciprocal trade" deals have no rules-of-origin chapter with value thresholds, so they are not included.
 
-## Adding an agreement
+## Mapping a whole country
+
+`docs/country-flow.md` describes the reusable flow. A research workflow finds every public trade agreement a country is in and pulls checked provisions from the official texts. `scripts/gen_lean.py` then turns the result into Lean.
+
+## Adding an agreement by hand
 
 1. Add any new parties to `TradeLean/Core/Country.lean` (both the constructor and `Country.all`).
 2. Add an `Agreement` record to the country file, citing articles from the official text.
