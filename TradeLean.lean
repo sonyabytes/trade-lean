@@ -5,6 +5,8 @@ import TradeLean.Core.Agreement
 import TradeLean.Agreements.USMCA
 import TradeLean.Agreements.CETA
 import TradeLean.Canada
+import TradeLean.Canada.All
+import TradeLean.Canada.Facts
 import TradeLean.UnitedStates
 import TradeLean.Compare
 import TradeLean.Partners
