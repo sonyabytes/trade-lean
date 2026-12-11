@@ -1,7 +1,7 @@
 export const meta = {
   name: 'map-country-agreements',
   description: 'Find every public trade agreement a country is party to, extract formalizable provisions from official texts, and adversarially verify them',
-  whenToUse: 'Country-by-country mapping of trade agreements into the TradeLean repo. args: {country, skipOriginFor?, knownIds?}',
+  whenToUse: 'Country-by-country mapping of trade agreements into the TradeLean repo. args: {country, skipOriginFor?, knownIds?, scope?, criticRounds?}',
   phases: [
     { title: 'Discover', detail: 'one finder per source category' },
     { title: 'Complete', detail: 'critic finds missing items and duplicates, until dry' },
@@ -13,6 +13,8 @@ export const meta = {
 const COUNTRY = (args && args.country) || 'Canada'
 const SKIP_ORIGIN = (args && args.skipOriginFor) || []
 const KNOWN = (args && args.knownIds) || []
+const SCOPE = (args && args.scope) || ''
+const CRITIC_ROUNDS = (args && args.criticRounds) || 3
 
 const CATEGORIES = ['fta', 'investment', 'wto', 'plurilateral', 'internal', 'sectoral', 'cooperation', 'other']
 const STATUSES = ['inForce', 'provisional', 'signed', 'terminated', 'superseded']
@@ -34,7 +36,7 @@ const ITEM = {
 }
 const LIST = { type: 'object', properties: { items: { type: 'array', items: ITEM } }, required: ['items'] }
 
-const COMMON = `Use WebSearch and WebFetch (load them with ToolSearch if needed). Prefer official sources: the government of ${COUNTRY}, wto.org, the agreement's own secretariat, UNCTAD Investment Policy Hub (investmentpolicy.unctad.org) for lists. Never guess: an item needs a source page that lists it. Exclude agreements still under negotiation, tax treaties, air transport agreements and social security agreements. Include signed-but-not-in-force and terminated/superseded agreements with the right status, since the map should be complete.`
+const COMMON = `Use WebSearch and WebFetch (load them with ToolSearch if needed). Prefer official sources: the government of ${COUNTRY}, wto.org, the agreement's own secretariat, UNCTAD Investment Policy Hub (investmentpolicy.unctad.org) for lists. Never guess: an item needs a source page that lists it. Exclude agreements still under negotiation, tax treaties, air transport agreements and social security agreements. Include signed-but-not-in-force and terminated/superseded agreements with the right status, since the map should be complete.${SCOPE ? `\n\nSCOPE FOR THIS RUN (overrides the lists above where they conflict): ${SCOPE}` : ''}`
 
 const FINDERS = [
   { key: 'fta', prompt: `List EVERY free trade agreement / economic partnership agreement ${COUNTRY} is or was party to (bilateral and plurilateral, including modernized versions as separate items only if the old one was superseded). Category "fta".` },
@@ -70,7 +72,7 @@ const CRITIC = {
   required: ['missing', 'duplicates', 'wrongStatus'],
 }
 let dry = 0
-for (let round = 1; round <= 3 && dry < 1; round++) {
+for (let round = 1; round <= CRITIC_ROUNDS && dry < 1; round++) {
   const current = [...byKey.values()].map(i => ({ id: i.id, name: i.name, category: i.category, status: i.status }))
   const c = await agent(
     `You are a completeness critic for a map of every public trade agreement ${COUNTRY} is party to (FTAs, investment treaties/FIPAs, WTO and plurilateral agreements, internal trade agreements, cooperation/sectoral instruments). Current list:\n${JSON.stringify(current)}\n\n1. Find agreements MISSING from the list: search the official lists again from different angles (by partner country, by year, by category). Return them as full items.\n2. Flag DUPLICATES (same agreement under two ids): keep the better id.\n3. Flag items whose STATUS is wrong (e.g. listed in force but terminated or superseded), with evidence.\n\n${COMMON}\nReturn empty arrays if the list is complete and correct.`,
@@ -86,7 +88,15 @@ for (let round = 1; round <= 3 && dry < 1; round++) {
 }
 
 const all = [...byKey.values()]
-const active = all.filter(i => i.status === 'inForce' || i.status === 'provisional')
+const inForce = all.filter(i => i.status === 'inForce' || i.status === 'provisional')
+// A workflow may start at most 1000 agents; extraction costs 2 per agreement.
+// Past that, extract the most central categories first and log the rest.
+const PRIORITY = ['fta', 'investment', 'wto', 'plurilateral', 'internal', 'sectoral', 'cooperation', 'other']
+const MAX_EXTRACT = Math.floor((990 - FINDERS.length - CRITIC_ROUNDS) / 2)
+const ranked = [...inForce].sort((a, b) => PRIORITY.indexOf(a.category) - PRIORITY.indexOf(b.category))
+const active = ranked.slice(0, MAX_EXTRACT)
+const capped = ranked.slice(MAX_EXTRACT)
+if (capped.length) log(`agent cap: ${capped.length} in-force items kept status-only without extraction: ${capped.map(i => i.id).join(', ')}`)
 log(`${all.length} agreements mapped; ${active.length} in force get full extraction; ${all.length - active.length} kept as status-only records`)
 
 const STANDARD_KEYS = `Use these standard keys when they apply, so agreements can be compared (add your own snake_case keys for other numeric provisions):
@@ -179,6 +189,7 @@ active.forEach((it, i) => {
   })
 })
 all.filter(i => !(i.status === 'inForce' || i.status === 'provisional')).forEach(i => out.push({ ...i, provisions: [], gaps: [], verified: false }))
+capped.forEach(i => out.push({ ...i, provisions: [], gaps: ['not extracted: workflow agent cap'], verified: false }))
 
 const count = s => out.reduce((n, a) => n + a.provisions.filter(p => p.verification === s).length, 0)
 log(`provisions: ${count('confirmed')} confirmed, ${count('corrected')} corrected, ${count('unverifiable')} unverifiable, ${count('unchecked')} unchecked, ${dropped.length} refuted and dropped`)

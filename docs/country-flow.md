@@ -11,6 +11,10 @@ The same five steps work for every country. Canada was the first one run through
    Optional args:
    - `skipOriginFor`: ids whose rules of origin are already modelled in `TradeLean/Agreements/` or a country registry (saves research time).
    - `knownIds`: ids already mapped, for reference.
+   - `scope`: free text that narrows or widens what counts for this run. It overrides the default lists. Use it for EU member states (map only what the state signed in its own name, since EU agreements live in the European Union map) and for countries with an unusual history (the UK before and after Brexit).
+   - `criticRounds`: how many completeness-critic rounds to allow (default 3). Large countries were still finding agreements in round 3, so use 5 for them.
+
+   A workflow can start at most 1000 agents, and each agreement in force costs 2 (extract and verify). Past that limit, the workflow extracts FTAs, investment, WTO, plurilateral and internal instruments first. It keeps the rest as status-only records with the gap `not extracted: workflow agent cap`, and logs their ids.
 
 2. **Save the result** the workflow returns to `data/<country>/agreements.json`, with the country name lowercased and spaces turned into hyphens (`data/mexico/agreements.json`).
 
