@@ -9,6 +9,9 @@ import TradeLean.Canada.All
 import TradeLean.Canada.Facts
 import TradeLean.Mexico.All
 import TradeLean.Mexico.Facts
+import TradeLean.UnitedStates.All
+import TradeLean.UnitedStates.Facts
+import TradeLean.CrossCountry
 import TradeLean.UnitedStates
 import TradeLean.Compare
 import TradeLean.Partners
