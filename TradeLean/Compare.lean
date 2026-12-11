@@ -1,5 +1,5 @@
-import TradeLean.USMCA
-import TradeLean.CETA
+import TradeLean.Agreements.USMCA
+import TradeLean.Agreements.CETA
 
 /-!
 # Canada sits in both agreements

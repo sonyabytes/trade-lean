@@ -1,0 +1,400 @@
+[
+  {
+    "id": "ceta",
+    "name": "Comprehensive Economic and Trade Agreement",
+    "shortName": "CETA",
+    "parties": [
+      "Canada",
+      "European Union"
+    ],
+    "inForce": "2017-09-21",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ceta-aecg/text-texte/P1.aspx?lang=eng",
+    "originChapter": "Protocol on rules of origin and origin procedures",
+    "valueMethods": [
+      {
+        "name": "MaxNOM",
+        "formula": "VNM / TV_or_EXW * 100 <= p",
+        "base": "transaction value or ex-works price of the product (price paid or payable to the producer at the place of last production, incl. all materials, excl. post-production transport/insurance and refundable internal taxes; Art. 1)",
+        "article": "Annex 5, Introductory Notes para. 8; definitions Art. 1",
+        "generalThreshold": null,
+        "note": "Thresholds set per product in Annex 5 PSRs. Phrase 'does not exceed p per cent of the transaction value or ex-works price' on the GAC page: 50% (83 occurrences), 40% (25), 20% (23), 25% (10), 45% (5), others rare. VNM = customs value at importation incl. transport to place of importation (Art. 1)."
+      },
+      {
+        "name": "NetCost",
+        "formula": "net cost = total cost - (sales promotion, marketing, after-sales service, royalties, shipping/packing, non-allowable interest)",
+        "base": "net cost",
+        "article": "Art. 17",
+        "generalThreshold": null,
+        "note": "Defined only for motor vehicles (8703.21-8703.90) under the Annex 5-A vehicle origin quota (Table D.1); not a general method."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "transaction value or ex-works price of the product",
+      "article": "Art. 6",
+      "exclusions": "Not for wholly obtained products (Art. 6.2); cannot exceed any Annex 5 max-value/weight %; textiles Ch. 50-63 use Annex 1 instead (10% net weight of non-originating basic textile materials, Annex 1 para. 3)"
+    },
+    "cumulation": {
+      "type": "full",
+      "article": "Art. 3",
+      "note": "Bilateral full cumulation: originating materials (Art. 3.1) and production on non-originating materials in the other Party (Art. 3.2, supplier's statement). Diagonal cumulation with a common FTA partner (Art. 3.8-3.10) applies only upon agreement on conditions; activation not verified."
+    },
+    "confidence": "high",
+    "note": "In force = provisional application date (SI/2017-47); full entry into force pending EU Member State ratifications.",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ceta-aecg/text-texte/P1.aspx?lang=eng",
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-15-eng.html",
+      "https://gazette.gc.ca/rp-pr/p2/2017/2017-09-07-x1/html/si-tr47-eng.html"
+    ]
+  },
+  {
+    "id": "cptpp",
+    "name": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+    "shortName": "CPTPP",
+    "parties": [
+      "Australia",
+      "Brunei Darussalam",
+      "Canada",
+      "Chile",
+      "Japan",
+      "Malaysia",
+      "Mexico",
+      "New Zealand",
+      "Peru",
+      "Singapore",
+      "United Kingdom",
+      "Viet Nam"
+    ],
+    "inForce": "2018-12-30",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/tpp-ptp/text-texte/03.aspx?lang=eng",
+    "originChapter": "Chapter 3 - Rules of Origin and Origin Procedures (incorporated TPP text)",
+    "valueMethods": [
+      {
+        "name": "FocusedValue",
+        "formula": "RVC = (VG - FVNM) / VG * 100 >= p",
+        "base": "value of the good (transaction value excluding costs of international shipment; Art. 3.1)",
+        "article": "Art. 3.5.1(a)",
+        "generalThreshold": null,
+        "note": "FVNM = only non-originating materials specified in the applicable Annex 3-D PSR. Thresholds per PSR in Annex 3-D."
+      },
+      {
+        "name": "BuildDown",
+        "formula": "RVC = (VG - VNM) / VG * 100 >= p",
+        "base": "value of the good",
+        "article": "Art. 3.5.1(b)",
+        "generalThreshold": null,
+        "note": "Threshold per PSR (Annex 3-D)."
+      },
+      {
+        "name": "BuildUp",
+        "formula": "RVC = VOM / VG * 100 >= p",
+        "base": "value of the good",
+        "article": "Art. 3.5.1(c)",
+        "generalThreshold": null,
+        "note": "Threshold per PSR (Annex 3-D)."
+      },
+      {
+        "name": "NetCost",
+        "formula": "RVC = (NC - VNM) / NC * 100 >= p",
+        "base": "net cost (Art. 3.9)",
+        "article": "Art. 3.5.1(d)",
+        "generalThreshold": null,
+        "note": "Automotive goods only. Example seen (CBSA D11-5-16): heading 87.03 Canada-Australia/Malaysia trade: 40% net cost or 50% build-down."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "value of the good (transaction value excl. international shipment costs)",
+      "article": "Art. 3.11",
+      "exclusions": "Exceptions listed in Annex 3-C (content not retrieved); applies only to materials failing the CTC; textiles/apparel use Art. 4.2 instead (10% of total weight of good, or of the classification-determining component for Ch. 61-63; elastomeric yarn must be wholly formed)"
+    },
+    "cumulation": {
+      "type": "full",
+      "article": "Art. 3.10",
+      "note": "Accumulation of originating goods/materials and of production on non-originating materials across all Parties."
+    },
+    "confidence": "high",
+    "note": "inForce is Canada's date (CBSA D11-5-16 footnote, SI/2018-101). Party list per May 2026 joint ministerial statement (UK joined 2024-12-15); Costa Rica accession substantially concluded May 2026 but not confirmed in force.",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/tpp-ptp/text-texte/03.aspx?lang=eng",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/tpp-ptp/text-texte/04.aspx?lang=eng",
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-16-eng.html",
+      "https://www.gov.uk/government/publications/conclusion-of-costa-ricas-cptpp-accession-working-group/joint-ministerial-statement-on-costa-ricas-accession-process-to-the-cptpp-6-may-2026"
+    ]
+  },
+  {
+    "id": "cuktca",
+    "name": "Canada-United Kingdom Trade Continuity Agreement",
+    "shortName": "CUKTCA",
+    "parties": [
+      "Canada",
+      "United Kingdom"
+    ],
+    "inForce": "2021-04-01",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ceta-aecg/text-texte/P1.aspx?lang=eng",
+    "originChapter": "CETA Protocol on rules of origin and origin procedures, incorporated by reference (Arts 1-2, Art. 3 paras 1-2C and 3, Arts 4-17, Annexes 1, 4, 5, 5-A, 7)",
+    "valueMethods": [
+      {
+        "name": "MaxNOM",
+        "formula": "VNM / TV_or_EXW * 100 <= p",
+        "base": "transaction value or ex-works price of the product",
+        "article": "CETA Annex 5 Introductory Notes para. 8 (incorporated)",
+        "generalThreshold": null,
+        "note": "Same PSRs as CETA Annex 5; thresholds per product (typically 50%, also 40/20/25%)."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "transaction value or ex-works price of the product",
+      "article": "CETA Protocol Art. 6 (incorporated)",
+      "exclusions": "As CETA: not for wholly obtained products; Annex 5 caps not exceedable; textiles Ch. 50-63 per Annex 1 (10% net weight)"
+    },
+    "cumulation": {
+      "type": "full",
+      "article": "CETA Protocol Art. 3 (incorporated, with UK paras 2A-2C)",
+      "note": "Bilateral full cumulation as CETA. Transitional EU cumulation (paras 2A-2C) and origin quotas expired 2024-04-01 (CBSA CN24-07)."
+    },
+    "confidence": "medium",
+    "note": "Could not open the CUKTCA legal text itself (GAC page links not retrievable); facts come from CBSA D11-5-18, CBSA CN24-07 and GAC chapter summary ('largely replicates the CETA rules of origin'). inForce derived from CN24-07: EU cumulation ends 2024-04-01, 'three years after entry into force'.",
+    "sources": [
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-18-eng.html",
+      "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn24-07-eng.html",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cuktca-acccru/summary-resume.aspx?lang=eng",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ceta-aecg/text-texte/P1.aspx?lang=eng"
+    ]
+  },
+  {
+    "id": "ckfta",
+    "name": "Free Trade Agreement between Canada and the Republic of Korea",
+    "shortName": "CKFTA",
+    "parties": [
+      "Canada",
+      "Republic of Korea"
+    ],
+    "inForce": "2015-01-01",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/korea-coree/fta-ale/03.aspx?lang=eng",
+    "originChapter": "Chapter Three: Rules of Origin",
+    "valueMethods": [
+      {
+        "name": "MaxNOM",
+        "formula": "VNM / TV_or_EXW * 100 <= p",
+        "base": "transaction value or ex-works price of the good",
+        "article": "Art. 3.4.1",
+        "generalThreshold": null,
+        "note": "Value test percentage given per product in Annex 3-A (values not retrieved). VNM = transaction/customs value at importation incl. freight, insurance, packing (Art. 3.5.2)."
+      },
+      {
+        "name": "MaxNOM_NetCost",
+        "formula": "VNM / NC * 100 <= p",
+        "base": "net cost",
+        "article": "Art. 3.4.2",
+        "generalThreshold": null,
+        "note": "Optional alternative only for headings 87.01-87.08."
+      },
+      {
+        "name": "MinOM_BuildUp",
+        "formula": "VOM / TV_or_EXW * 100 >= p",
+        "base": "transaction value or ex-works price",
+        "article": "Art. 3.4.3",
+        "generalThreshold": null,
+        "note": "Optional alternative only for headings 87.01-87.06."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "transaction value or ex-works price of the good",
+      "article": "Art. 3.8",
+      "exclusions": "Not for Ch. 50-63 (instead 10% of total weight of non-originating yarns: Ch. 50-60 of the good, Ch. 61-63 of the classification-determining component); Ch. 1-21 goods only if the material is in a different subheading (unless Annex 3-A provides)"
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 3.7",
+      "note": "Originating goods of either Party count as originating; production accumulation only where all non-originating materials undergo sufficient production in the Parties. Para. 3 allows future review for cross/pan-FTA cumulation."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/korea-coree/fta-ale/03.aspx?lang=eng",
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-12-eng.html",
+      "https://www.canada.ca/en/news/archive/2015/01/canada-south-korea-celebrate-entry-into-force-free-trade-agreement.html"
+    ]
+  },
+  {
+    "id": "cefta",
+    "name": "Free Trade Agreement between Canada and the States of the European Free Trade Association",
+    "shortName": "Canada-EFTA FTA",
+    "parties": [
+      "Canada",
+      "Iceland",
+      "Liechtenstein",
+      "Norway",
+      "Switzerland"
+    ],
+    "inForce": "2009-07-01",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/european-association-europeenne/fta-ale/annex-c-annexe.aspx?lang=eng",
+    "originChapter": "Annex C - Rules of Origin and Administrative Co-operation",
+    "valueMethods": [
+      {
+        "name": "MaxNOM",
+        "formula": "VNM / TV_or_EXW * 100 <= p",
+        "base": "transaction value or ex-works price of the product (transaction value when sold by producer at place of production, or customs value, excl. post-production freight/insurance; Art. 1)",
+        "article": "Appendix I (PSRs); Art. 1 definitions",
+        "generalThreshold": null,
+        "note": "Per-product percentages in Appendix I (not retrieved). General same-subheading rule Art. 4.2: VNM classified as/with the product <= 40% of TV/EXW (not Ch. 39, 50-63)."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "transaction value or ex-works price of the product",
+      "article": "Annex C Art. 5",
+      "exclusions": "Not Ch. 50-63 under para. 1; Ch. 50-60, 63.01-63.05, 6307.10/.90, 63.08, new rags 63.10: 10% of total weight of non-originating yarns/fabrics; Ch. 61-62, 63.06, 6307.20: chapter notes apply; Appendix I max-value % must include these materials"
+    },
+    "cumulation": {
+      "type": "full",
+      "article": "Annex C Art. 2 and Art. 21",
+      "note": "Origin acquired 'in the territories of the Parties' (Art. 2); production on non-originating materials in another Party may be counted (Art. 21). Art. 21.4: review of cross/pan-FTA cumulation."
+    },
+    "confidence": "high",
+    "note": "Date: EFTA Secretariat/SECO and 2009 Canadian release give 1 July 2009; one GAC page says July 2, 2009.",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/european-association-europeenne/fta-ale/annex-c-annexe.aspx?lang=eng",
+      "https://www.efta.int/trade-relations/free-trade-network/canada",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/european-association-europeenne/fta-ale/info.aspx?lang=eng"
+    ]
+  },
+  {
+    "id": "cifta",
+    "name": "Canada-Israel Free Trade Agreement (as amended by the 2018 Protocol)",
+    "shortName": "CIFTA",
+    "parties": [
+      "Canada",
+      "Israel"
+    ],
+    "inForce": "2019-09-01",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/israel/fta-ale/text-texte/03.aspx?lang=eng",
+    "originChapter": "Chapter Three: Rules of Origin",
+    "valueMethods": [
+      {
+        "name": "MaxNOM_SameSubheadingParts",
+        "formula": "VNM_parts_same_subheading / TV * 100 <= 65",
+        "base": "transaction value of the good (price paid or payable to producer at place of last production, incl. all materials; Art. 3.14)",
+        "article": "Art. 3.4.2",
+        "generalThreshold": 65,
+        "note": "Residual rule only: when good and non-originating parts fall in the same subheading/heading (not Ch. 61-63)."
+      },
+      {
+        "name": "MaxNOM",
+        "formula": "VNM / TV * 100 <= p",
+        "base": "transaction value of the good",
+        "article": "Annex 3.4",
+        "generalThreshold": null,
+        "note": "Chapter has no general value-test article; any value-based PSRs are in Annex 3.4, which could not be retrieved in its 2018 form (GAC/SICE/Justice pages unavailable)."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "transaction value of the good",
+      "article": "Art. 3.5",
+      "exclusions": "Non-originating materials of Ch. 50-63 used in goods of Ch. 50-63"
+    },
+    "cumulation": {
+      "type": "full",
+      "article": "Art. 3.2",
+      "note": "Bilateral: originating goods and production on non-originating materials in the other Party count (Art. 3.2.1). Diagonal with common FTA non-Party (Art. 3.2.2) only upon agreement (Art. 3.2.3); no activation found, and SOR/2019-276 gives force of law to Art. 3.2 para. 1 only."
+    },
+    "confidence": "medium",
+    "note": "Modernized text in force 2019-09-01 (SOR/2019-276, SI/2019-77; GAC). Original CIFTA in force 1997-01-01. Medium only because Annex 3.4 PSRs were not verified.",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/israel/fta-ale/text-texte/03.aspx?lang=eng",
+      "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-276/page-1.html",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/israel/fta-ale/index.aspx?lang=eng"
+    ]
+  },
+  {
+    "id": "cufta",
+    "name": "Canada-Ukraine Free Trade Agreement (2023 modernized)",
+    "shortName": "CUFTA",
+    "parties": [
+      "Canada",
+      "Ukraine"
+    ],
+    "inForce": "2024-07-01",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ukraine/text-texte/2023/03.aspx?lang=eng",
+    "originChapter": "Chapter 3: Rules of Origin and Origin Procedures",
+    "valueMethods": [
+      {
+        "name": "MaxNOM",
+        "formula": "VNM / TV_or_EXW * 100 <= p",
+        "base": "transaction value or ex-works price of the product (price paid or payable to producer at place of last production, incl. all materials; Art. 3.1)",
+        "article": "Annex 3-A (PSRs); Art. 3.1 definitions",
+        "generalThreshold": null,
+        "note": "Per-product. Phrase counts on GAC Annex 3-A page: 50% (79), 20% (20), 25% (8), 65% (3), 40% (2)."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "transaction value or ex-works price of the product",
+      "article": "Art. 3.6",
+      "exclusions": "Not for wholly obtained products; Annex 3-A caps not exceedable; Ch. 50-60: 10% of total weight; Ch. 61-62: chapter notes; Ch. 63: 10% of weight of classification-determining component"
+    },
+    "cumulation": {
+      "type": "diagonal",
+      "article": "Art. 3.3 and Annex 3-C",
+      "note": "Bilateral full cumulation (Art. 3.3.1-2) plus diagonal cumulation with common FTA partners activated from entry into force via Annex 3-C: EFTA states, EU Member States, Israel, UK."
+    },
+    "confidence": "high",
+    "note": "Modernized agreement signed 2023-09-22, in force 2024-07-01 (GAC news release; SI/2024-16). 2017 CUFTA (in force 2017-08-01) terminated on that date.",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ukraine/text-texte/2023/03.aspx?lang=eng",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ukraine/text-texte/2023/03a.aspx?lang=eng",
+      "https://www.canada.ca/en/global-affairs/news/2024/07/modernized-canada-ukraine-free-trade-agreement-enters-into-force.html",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ukraine/summary-negotiated-resume-negocies.aspx?lang=eng"
+    ]
+  },
+  {
+    "id": "cjfta",
+    "name": "Free Trade Agreement between Canada and the Hashemite Kingdom of Jordan",
+    "shortName": "CJFTA",
+    "parties": [
+      "Canada",
+      "Jordan"
+    ],
+    "inForce": "2012-10-01",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/jordan-jordanie/fta-ale/04.aspx?lang=eng",
+    "originChapter": "Chapter 4: Rules of Origin",
+    "valueMethods": [
+      {
+        "name": "MaxNOM",
+        "formula": "VNM / TV * 100 <= p",
+        "base": "transaction value of the good (sold by producer at place of production, or customs value, excl. post-production freight; Art. 4-15)",
+        "article": "Art. 4-2.1",
+        "generalThreshold": null,
+        "note": "Percentage given per product in Annex 4-1 (values not retrieved). Residual same-subheading rule Art. 4-1.1(d): VNM <= 65% of transaction value (not Ch. 39, 50-63)."
+      },
+      {
+        "name": "MaxNOM_NetCost",
+        "formula": "VNM / NC * 100 <= p",
+        "base": "net cost",
+        "article": "Art. 4-2.2",
+        "generalThreshold": null,
+        "note": "Optional alternative only for headings 87.01-87.08."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "transaction value of the good",
+      "article": "Art. 4-4",
+      "exclusions": "Ch. 1-21 only if material in a different subheading (unless Annex 4-1 provides); Ch. 50-60, 63.01-63.05, 6307.10/.90, 63.08, new rags 63.10: 10% of total weight of yarns/fabrics; Ch. 61-62, 63.06, 6307.20: chapter notes"
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 4-3",
+      "note": "Production accumulation where all non-originating materials satisfy Annex 4-1 in the Parties. Diagonal with common FTA non-Party (paras 2-3) only once equivalent provisions are in force with that non-Party; activation not verified."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/jordan-jordanie/fta-ale/04.aspx?lang=eng",
+      "https://www.canada.ca/en/employment-social-development/services/labour-relations/international/agreements/jordan.html",
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-10-eng.html"
+    ]
+  }
+]

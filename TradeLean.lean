@@ -1,4 +1,10 @@
-import TradeLean.Basic
-import TradeLean.USMCA
-import TradeLean.CETA
+import TradeLean.Core.Basic
+import TradeLean.Core.Origin
+import TradeLean.Core.Country
+import TradeLean.Core.Agreement
+import TradeLean.Agreements.USMCA
+import TradeLean.Agreements.CETA
+import TradeLean.Canada
+import TradeLean.UnitedStates
 import TradeLean.Compare
+import TradeLean.Partners

@@ -1,13 +1,15 @@
-import TradeLean.Basic
+import TradeLean.Core.Agreement
 
 /-!
 # USMCA / CUSMA (US–Mexico–Canada), Chapter 4: Rules of Origin
 
 Source: https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/Text/04%20Rules%20of%20Origin.pdf
 
-Scope: only the *general* regional value content (RVC) test of Article 4.5 and the
-de minimis rule of Article 4.12. Product-specific rules (tariff shift, autos at 75%,
-textiles) are not modelled yet.
+Scope: the regional value content (RVC) formulas of Article 4.5 and the de minimis
+rule of Article 4.12. Article 4.5 defines the formulas; the thresholds come from the
+product-specific rules in Annex 4-B, most of which use 60% (transaction value) or
+50% (net cost). Those two values are used below. Autos (75%) and textiles are not
+modelled yet.
 -/
 namespace TradeLean.USMCA
 
@@ -21,10 +23,10 @@ structure Good where
   vnm : Nat
   deriving Repr
 
-/-- Art. 4.5, transaction value method: `(TV − VNM) / TV × 100 ≥ 60`. -/
+/-- Art. 4.5 transaction value method at the common 60% threshold. -/
 abbrev QualifiesTV (g : Good) : Prop := AtLeastPct 60 (g.tv - g.vnm) g.tv
 
-/-- Art. 4.5, net cost method: `(NC − VNM) / NC × 100 ≥ 50`. -/
+/-- Art. 4.5 net cost method at the common 50% threshold. -/
 abbrev QualifiesNC (g : Good) : Prop := AtLeastPct 50 (g.nc - g.vnm) g.nc
 
 /-- Where the rule allows either method, the exporter may pick. -/
@@ -46,5 +48,21 @@ theorem qualifiesTV_of_cheaper_inputs (g : Good) (v : Nat)
     QualifiesTV { g with vnm := v } := by
   simp only [QualifiesTV, AtLeastPct] at *
   omega
+
+/-- Registry record. Shared by Canada's and the United States' agreement lists. -/
+def agreement : Agreement where
+  id := "usmca"
+  shortName := "USMCA"
+  name := "Agreement between the United States of America, the United Mexican States, and Canada"
+  parties := [.unitedStates, .mexico, .canada]
+  inForce := "2020-07-01"
+  textUrl := "https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/Text/04%20Rules%20of%20Origin.pdf"
+  originChapter := "Chapter 4 (Rules of Origin); product-specific rules in Annex 4-B"
+  valueTests := [
+    .vt .buildDown .transactionValue "Art. 4.5.2",
+    .vt .netCost .netCost "Art. 4.5.3"]
+  deMinimis := some { percent := 10, base := .transactionValue, article := "Art. 4.12" }
+  cumulation := .full
+  cumulationArticle := "Art. 4.11"
 
 end TradeLean.USMCA

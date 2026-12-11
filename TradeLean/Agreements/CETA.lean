@@ -1,4 +1,4 @@
-import TradeLean.Basic
+import TradeLean.Core.Agreement
 
 /-!
 # CETA (EU–Canada), Protocol on Rules of Origin
@@ -29,5 +29,22 @@ abbrev Tolerance (failingVnm : Nat) (g : Good) : Prop := AtMostPct 10 failingVnm
 theorem maxNOM_mono {p q : Nat} (hpq : p ≤ q) (g : Good) :
     QualifiesMaxNOM p g → QualifiesMaxNOM q g := by
   exact fun h => Nat.le_trans h (Nat.mul_le_mul_right _ hpq)
+
+/-- Registry record. -/
+def agreement : Agreement where
+  id := "ceta"
+  shortName := "CETA"
+  name := "Comprehensive Economic and Trade Agreement"
+  parties := [.canada, .europeanUnion]
+  inForce := "2017-09-21"
+  textUrl := "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ceta-aecg/text-texte/P1.aspx?lang=eng"
+  originChapter := "Protocol on rules of origin and origin procedures; product-specific rules in Annex 5"
+  valueTests := [
+    .vt .maxNOM .exWorks "Annex 5, Introductory Notes para. 8",
+    .vt .maxNOM .netCost "Art. 17"]
+  deMinimis := some { percent := 10, base := .exWorks, article := "Art. 6" }
+  textileDeMinimis := some { percent := 10, base := .weight, article := "Annex 1" }
+  cumulation := .full
+  cumulationArticle := "Art. 3"
 
 end TradeLean.CETA

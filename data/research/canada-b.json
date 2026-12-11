@@ -1,0 +1,151 @@
+[
+  {
+    "id": "ccfta",
+    "name": "Canada–Chile Free Trade Agreement",
+    "shortName": "CCFTA",
+    "parties": ["Canada", "Chile"],
+    "inForce": "1997-07-05",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/chile-chili/fta-ale/02d.aspx?lang=eng",
+    "originChapter": "Chapter D (Rules of Origin), as amended; modernized rules of origin in force 2021-10-15",
+    "valueMethods": [
+      {"name": "transaction value", "formula": "RVC = (TV - VNM) / TV * 100", "base": "transaction value of the good adjusted to an F.O.B. basis", "article": "Art. D-02(2)", "generalThreshold": null, "note": "Exporter/producer chooses TV or net cost (D-02(1)). Thresholds are product-specific (Annex D-01). Only general figure: the Art. D-01(d) fallback (good and non-originating material in same subheading) requires RVC >= 35% under TV or >= 25% under net cost; same 35%/25% pattern appears in Annex D-01 rules. Threshold is a MINIMUM RVC."},
+      {"name": "net cost", "formula": "RVC = (NC - VNM) / NC * 100", "base": "net cost (total cost minus sales promotion, marketing, after-sales service, royalties, shipping/packing, non-allowable interest)", "article": "Art. D-02(3)", "generalThreshold": null, "note": "Mandatory instead of TV when there is no/unacceptable TV, related-party sales >85%, accumulation under D-04 is used, or the good is a designated intermediate material (D-02(5)). Automotive goods have their own RVC rules in Art. D-03."}
+    ],
+    "deMinimis": {"percent": 10, "base": "transaction value of the good adjusted to F.O.B. (or total cost if TV unacceptable under Customs Valuation Agreement Art. 1)", "article": "Art. D-05", "exclusions": "HS Ch. 1-21 goods unless material in a different subheading; textiles Ch. 50-60 (and 61-63 component) use 10% by weight of fibres/yarns instead. Raised from 9% by 2017 amendments (in force 2021-10-15)."},
+    "cumulation": {"type": "bilateral", "article": "Art. D-04", "note": "D-04(1): accumulation of production in either Party (bilateral, production may be counted). D-04(2)-(3): cumulation with a common FTA partner (diagonal) only once equivalent provisions are in force with that non-Party and the Parties agree; not verified as activated."},
+    "confidence": "high",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/chile-chili/fta-ale/02d.aspx?lang=eng",
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-4-eng.html",
+      "https://international.canada.ca/en/services/business/trade/agreements-negotiations/investment-agreements"
+    ]
+  },
+  {
+    "id": "cpfta",
+    "name": "Canada–Peru Free Trade Agreement",
+    "shortName": "CPFTA",
+    "parties": ["Canada", "Peru"],
+    "inForce": "2009-08-01",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/peru-perou/fta-ale/03.aspx?lang=eng",
+    "originChapter": "Chapter Three: Rules of Origin",
+    "valueMethods": [
+      {"name": "value test (maximum non-originating materials, transaction value)", "formula": "VNM / TV * 100 <= X (X set per product in Annex 301)", "base": "transaction value of the good when sold by the producer at the place of production (or customs value), excluding costs after leaving the place of production such as freight and insurance (ex-works-like)", "article": "Art. 303(1); TV defined Art. 318", "generalThreshold": null, "note": "Build-down style but expressed as a MAXIMUM non-originating share, not a minimum RVC. Thresholds per product in Annex 301; values seen there: mostly 'does not exceed 65%' (most common), also 50%, 35%, 55%, 40%, 60%. Art. 301(d) same-subheading fallback: VNM classified as or with the good <= 55% of TV."},
+      {"name": "value test (net cost)", "formula": "VNM / NC * 100 <= X", "base": "net cost", "article": "Art. 303(2),(4)", "generalThreshold": null, "note": "Only for goods of headings 87.01-87.08, at exporter/producer's choice (TV or NC)."}
+    ],
+    "deMinimis": {"percent": 10, "base": "transaction value of the good", "article": "Art. 307", "exclusions": "HS Ch. 1-21 unless material in a different subheading (or same subheading but different from the good); textiles Ch. 50-60 and 61-63 (component) use 15% by weight of yarns/fibres."},
+    "cumulation": {"type": "bilateral", "article": "Art. 306", "note": "306(1) originating goods of either Party; 306(2) accumulation of production in both Parties. 306(3)-(4): diagonal with a common FTA partner only once equivalent provisions are in force; not verified as activated."},
+    "confidence": "high",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/peru-perou/fta-ale/03.aspx?lang=eng",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/peru-perou/fta-ale/annex-301-annexe.aspx?lang=eng",
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-8-eng.html"
+    ]
+  },
+  {
+    "id": "ccofta",
+    "name": "Canada–Colombia Free Trade Agreement",
+    "shortName": "CCOFTA",
+    "parties": ["Canada", "Colombia"],
+    "inForce": "2011-08-15",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/colombia-colombie/fta-ale/03.aspx?lang=eng",
+    "originChapter": "Chapter Three: Rules of Origin",
+    "valueMethods": [
+      {"name": "value test (maximum non-originating materials, transaction value)", "formula": "VNM / TV * 100 <= X (X set per product in Annex 301)", "base": "transaction value of the good when sold by the producer at the place of production (or customs value), excluding costs after leaving the place of production such as freight and insurance (ex-works-like)", "article": "Art. 303(1); TV defined Art. 318", "generalThreshold": null, "note": "MAXIMUM non-originating share. Per-product thresholds in Annex 301; values seen: mostly 65%, also 50%, 55%, 35%, 60%, 40%. Art. 301(d) same-subheading fallback (not for Ch. 1-24, 39.01-39.14, Ch. 50-63): VNM classified as or with the good <= 55% of TV."},
+      {"name": "value test (net cost)", "formula": "VNM / NC * 100 <= X", "base": "net cost", "article": "Art. 303(2),(5)-(7)", "generalThreshold": null, "note": "Only for goods of headings 87.01-87.08, at exporter/producer's choice; averaging rules for vehicles and parts."}
+    ],
+    "deMinimis": {"percent": 10, "base": "transaction value of the good", "article": "Art. 307", "exclusions": "HS Ch. 1-24 unless material in a different subheading; textiles Ch. 50-60 and 61-63 (component) use 15% by weight of yarns."},
+    "cumulation": {"type": "bilateral", "article": "Art. 306", "note": "306(1)-(2) bilateral incl. accumulation of production; 306(3)-(4) diagonal with common FTA partner only once equivalent provisions in force; not verified as activated."},
+    "confidence": "high",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/colombia-colombie/fta-ale/03.aspx?lang=eng",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/colombia-colombie/fta-ale/annex-301-annexe.aspx?lang=eng",
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-9-eng.html"
+    ]
+  },
+  {
+    "id": "cpafta",
+    "name": "Canada–Panama Free Trade Agreement",
+    "shortName": "CPAFTA",
+    "parties": ["Canada", "Panama"],
+    "inForce": "2013-04-01",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/panama/fta-ale/03.aspx?lang=eng",
+    "originChapter": "Chapter Three: Rules of Origin",
+    "valueMethods": [
+      {"name": "value test (maximum non-originating materials, transaction value)", "formula": "VNM / TV * 100 <= X (X set per product in Annex 3.02)", "base": "transaction value of the good when sold by the producer at the place of production (or customs value), excluding costs after leaving the place of production such as freight and insurance (ex-works-like)", "article": "Art. 3.04(1); TV defined Art. 3.01", "generalThreshold": null, "note": "Text is internally inconsistent: the published formula reads RVC = (TV - VNM)/TV x 100, but RVC is defined as 'value of non-originating material ... as a percentage of the transaction value', and the operative test is that VNM 'does not exceed the percentage specified in Annex 3.02'. Treat as a MAXIMUM non-originating share. Annex values seen: mostly 65%, also 50%, 70%, 40%, 35%. Art. 3.02(d) same-subheading fallback: VNM <= 65% of TV."},
+      {"name": "value test (net cost)", "formula": "VNM / NC * 100 <= X", "base": "net cost", "article": "Art. 3.04(2),(5)", "generalThreshold": null, "note": "Only for goods of headings 87.01-87.08, at exporter/producer's choice."}
+    ],
+    "deMinimis": {"percent": 10, "base": "transaction value of the good", "article": "Art. 3.06", "exclusions": "HS Ch. 1-22 unless material in a different subheading (except as Annex 3.02 provides); textiles Ch. 50-60 and 61-63 (component) use 10% by weight of yarns."},
+    "cumulation": {"type": "bilateral", "article": "Art. 3.05", "note": "3.05(1) accumulation of production in both Parties; 3.05(2)-(3) diagonal with common FTA partner only once equivalent provisions in force and Parties agree; not verified as activated."},
+    "confidence": "high",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/panama/fta-ale/03.aspx?lang=eng",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/panama/fta-ale/03_02.aspx?lang=eng",
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-11-eng.html"
+    ]
+  },
+  {
+    "id": "chfta",
+    "name": "Canada–Honduras Free Trade Agreement",
+    "shortName": "CHFTA",
+    "parties": ["Canada", "Honduras"],
+    "inForce": "2014-10-01",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/honduras/fta-ale/04.aspx?lang=eng",
+    "originChapter": "Chapter Four: Rules of Origin",
+    "valueMethods": [
+      {"name": "transaction value", "formula": "RVC = (TV - VNM) / TV * 100", "base": "transaction value of the good adjusted on an ex-factory price basis (Art. 4.1)", "article": "Art. 4.3(2)", "generalThreshold": null, "note": "Default method. MINIMUM RVC, set per product in Annex 4.1; values seen there: mostly 35%, also 50%, 30%, 40%. Art. 4.2(d) same-subheading fallback (not Ch. 39, 50-63): RVC >= 35% (TV) or >= 25% (NC)."},
+      {"name": "net cost", "formula": "RVC = (NC - VNM) / NC * 100", "base": "net cost", "article": "Art. 4.3(3)-(4)", "generalThreshold": null, "note": "Only for automotive goods: NC method for 87.01, 8703.21-8703.90, 87.04-87.08; choice of TV or NC for 8407.31-8407.34, 87.02, 8703.10."}
+    ],
+    "deMinimis": {"percent": 10, "base": "transaction value of the good, calculated per Art. 4.3 (ex-factory basis)", "article": "Art. 4.5", "exclusions": "HS Ch. 1-24 unless material in a different subheading (except as Annex 4.1 provides); textiles Ch. 50-60 and 61-63/9404.90 (component) use 10% by weight of yarn."},
+    "cumulation": {"type": "bilateral", "article": "Art. 4.4", "note": "4.4(1) accumulation of production in both Parties; 4.4(2)-(3) diagonal with a common FTA or customs-union partner only once equivalent provisions in force and Parties agree; not verified as activated."},
+    "confidence": "high",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/honduras/fta-ale/04.aspx?lang=eng",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/honduras/fta-ale/04_1.aspx?lang=eng",
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-13-eng.html"
+    ]
+  },
+  {
+    "id": "ccrfta",
+    "name": "Canada–Costa Rica Free Trade Agreement",
+    "shortName": "CCRFTA",
+    "parties": ["Canada", "Costa Rica"],
+    "inForce": "2002-11-01",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/costa_rica/fta-ale/04.aspx?lang=eng",
+    "originChapter": "Chapter IV: Rules of Origin",
+    "valueMethods": [
+      {"name": "transaction value", "formula": "RVC = (TV - VNM) / TV * 100", "base": "transaction value of the good adjusted to an F.O.B. basis", "article": "Art. IV.2(2)", "generalThreshold": null, "note": "Original 2002 agreement; no modernized version in force (GAC lists only the 2002 FTA as in force). MINIMUM RVC set per product in Annex IV.1 (annex not tallied). Art. IV.1(4) same-subheading fallback (not Ch. 39, 50-63): RVC >= 35% (TV) or >= 25% (NC)."},
+      {"name": "net cost", "formula": "RVC = (NC - VNM) / NC * 100", "base": "net cost", "article": "Art. IV.2(3)", "generalThreshold": null, "note": "Available (at exporter/producer's choice) only for automotive goods of 8407.31-8407.34 and 87.01-87.08."}
+    ],
+    "deMinimis": {"percent": 10, "base": "transaction value of the good adjusted to F.O.B.", "article": "Art. IV.4", "exclusions": "HS Ch. 1-24 unless material in a different subheading (except as Annex IV.1 provides); textiles Ch. 50-63 use 10% by weight of fibres/yarns in the classification-determining component."},
+    "cumulation": {"type": "bilateral", "article": "Art. IV.3", "note": "Accumulation of production in both Parties only; no third-party/diagonal provision in the chapter."},
+    "confidence": "high",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/costa_rica/fta-ale/04.aspx?lang=eng",
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-3-eng.html",
+      "https://international.canada.ca/en/services/business/trade/agreements-negotiations/investment-agreements"
+    ]
+  },
+  {
+    "id": "cicepa",
+    "name": "Canada–Indonesia Comprehensive Economic Partnership Agreement",
+    "shortName": "CICEPA",
+    "parties": ["Canada", "Indonesia"],
+    "inForce": "2026-12-01",
+    "textUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/indonesia-indonesie/cepa-apeg/text-texte.aspx?lang=eng",
+    "originChapter": "Chapter 3: Rules of Origin and Origin Procedures (Section B, Arts. 3.2-3.14; Annex 3-B)",
+    "valueMethods": [
+      {"name": "maximum value of non-originating materials (MaxNOM)", "formula": "MaxNOM = VNM / value of the good * 100 <= X", "base": "value of the good: price paid or payable to the producer at the place of last production, including all materials; may include domestic transport to port of export and port-of-export costs (Art. 3.1)", "article": "Annex 3-B, Section A (General Interpretive Notes); definitions Art. 3.1", "generalThreshold": null, "note": "MAXIMUM non-originating share, per product in Annex 3-B. Values seen: 60% (most common, ~223 rules), 50% (~44), 45%, 65%, 70%. VNM = customs value incl. transport to place of importation."},
+      {"name": "focused value", "formula": "VNM(specified HS materials only) / value of the good * 100 <= X", "base": "value of the good", "article": "Annex 3-B, Section A", "generalThreshold": null, "note": "Only non-originating materials of the listed chapter/heading/subheading count."},
+      {"name": "net cost", "formula": "VNM / NC * 100 <= X", "base": "net cost (Art. 3.6)", "article": "Art. 3.6; Annex 3-B, Section A", "generalThreshold": null, "note": "Alternative only where the PSR offers it (automotive); values seen: 80%, 70%, 60% of net cost."}
+    ],
+    "deMinimis": {"percent": 10, "base": "value of the good (non-textiles); total weight of the good for HS Ch. 50-63", "article": "Art. 3.7", "exclusions": "Applies only to failing a change-in-tariff-classification requirement; textiles Ch. 50-63 measured by weight (10%) instead of value; de minimis VNM counts toward any value-based PSR. No agricultural-chapter exclusion seen."},
+    "cumulation": {"type": "bilateral", "article": "Art. 3.4", "note": "3.4(1)-(2) bilateral cumulation of originating materials. 3.4(3) full cumulation (production on non-originating materials) applies only if Indonesia concludes an FTA with equivalent provision or Parties decide after review. 3.4(4)-(5) diagonal with common FTA partner only if equivalent provisions in force and Parties agree. Neither verified as active."},
+    "confidence": "medium",
+    "sources": [
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/indonesia-indonesie/cepa-apeg/text-texte.aspx?lang=eng",
+      "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/indonesia-indonesie/cepa-apeg/index.aspx?lang=eng",
+      "https://www.cbsa-asfc.gc.ca/publications/dm-md/d11/d11-5-19-eng.html",
+      "https://www.tradecommissioner.gc.ca/en/market-industry-info/free-trade-agreements.html"
+    ]
+  }
+]

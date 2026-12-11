@@ -1,0 +1,368 @@
+[
+  {
+    "id": "caftaDr",
+    "name": "Dominican Republic-Central America-United States Free Trade Agreement",
+    "shortName": "CAFTA-DR",
+    "parties": [
+      "United States",
+      "Costa Rica",
+      "Dominican Republic",
+      "El Salvador",
+      "Guatemala",
+      "Honduras",
+      "Nicaragua"
+    ],
+    "inForce": "2006-03-01",
+    "inForceNote": "US date with El Salvador (first). Staggered: Honduras and Nicaragua 2006-04-01, Guatemala 2006-07-01, Dominican Republic 2007-03-01, Costa Rica 2009-01-01.",
+    "textUrl": "https://ustr.gov/sites/default/files/uploads/agreements/cafta/asset_upload_file240_3921.pdf",
+    "originChapter": "Chapter 4 (Rules of Origin and Origin Procedures)",
+    "valueMethods": [
+      {
+        "name": "build-down",
+        "formula": "(AV - VNM) / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 4.2.1(a)",
+        "generalThreshold": null,
+        "note": "Thresholds set per product in Annex 4.1. Values seen in Annex 4.1 include 30% and 35% (build-down), 40% (build-up), 65% (build-down, HS 84.56-84.63). VNM excludes self-produced materials."
+      },
+      {
+        "name": "build-up",
+        "formula": "VOM / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 4.2.1(b)",
+        "generalThreshold": null,
+        "note": "Thresholds per product in Annex 4.1. VOM = originating materials acquired or self-produced."
+      },
+      {
+        "name": "net cost",
+        "formula": "(NC - VNM) / NC * 100",
+        "base": "net cost",
+        "article": "Art. 4.2.3",
+        "generalThreshold": null,
+        "note": "Optional alternative ('may') for automotive goods only: HS 8407.31-8407.34, 8408.20, 84.09, 87.01-87.08 (fn. 1). Averaging rules Art. 4.2.4-4.2.5. Threshold per product in Annex 4.1."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "adjusted value of the good",
+      "article": "Art. 4.6.1",
+      "exclusions": "Annex 4.6: Chapter 4 dairy materials into Ch.4 goods and listed dairy preparations (1901.10/1901.20/1901.90/2105/2106.90/2202.90/2309.90); citrus (0805/2009.11-2009.39) into juices; coffee 0901/2101; rice 1006 into 1102/1103/1904.90; Ch.15 oils; sugar 1701 into 1701-1703; Ch.17 into 1806.10; and generally non-originating materials in Chapters 1-24 goods unless classified in a different subheading than the good. Textiles: Art. 4.6.2 defers to Art. 3.25.7.",
+      "textiles": {
+        "percent": 10,
+        "base": "total weight of the component that determines tariff classification (textile/apparel goods)",
+        "article": "Art. 3.25.7 (via Art. 4.6.2)",
+        "source": "19 CFR 10.598(c)"
+      }
+    },
+    "cumulation": {
+      "type": "regional",
+      "article": "Art. 4.5",
+      "note": "Not in the bilateral/diagonal/full list: originating materials of any of the 7 Parties count as originating in the producing Party (4.5.1); 4.5.2 lets production by one or more producers in one or more Parties be combined."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://ustr.gov/sites/default/files/uploads/agreements/cafta/asset_upload_file240_3921.pdf",
+      "https://ustr.gov/sites/default/files/uploads/agreements/cafta/asset_upload_file23_3943.pdf",
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-J",
+      "https://www.cbp.gov/trade/free-trade-agreements/cafta-dr/costa-rica"
+    ]
+  },
+  {
+    "id": "colombiaTpa",
+    "name": "United States-Colombia Trade Promotion Agreement",
+    "shortName": "Colombia TPA",
+    "parties": [
+      "United States",
+      "Colombia"
+    ],
+    "inForce": "2012-05-15",
+    "textUrl": "https://ustr.gov/sites/default/files/uploads/agreements/fta/colombia/asset_upload_file788_10154.pdf",
+    "originChapter": "Chapter 4 (Rules of Origin and Origin Procedures)",
+    "valueMethods": [
+      {
+        "name": "build-down",
+        "formula": "(AV - VNM) / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 4.2.1(a)",
+        "generalThreshold": null,
+        "note": "Thresholds per product in Annex 4.1 (annex values not checked). VNM excludes self-produced materials."
+      },
+      {
+        "name": "build-up",
+        "formula": "VOM / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 4.2.1(b)",
+        "generalThreshold": null,
+        "note": "Thresholds per product in Annex 4.1."
+      },
+      {
+        "name": "net cost",
+        "formula": "(NC - VNM) / NC * 100",
+        "base": "net cost",
+        "article": "Art. 4.2.3",
+        "generalThreshold": null,
+        "note": "MANDATORY ('shall ... based solely on') for automotive goods only: HS 8407.31-8407.34, 8408.20, 84.09, 87.01-87.08 where Annex 4.1 specifies an RVC test; build-down/build-up not available for these. 19 CFR 10.3015(d) agrees ('shall')."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "adjusted value of the good",
+      "article": "Art. 4.6",
+      "exclusions": "Annex 4.6: Chapter 4 dairy materials into Ch.4 goods and listed dairy preparations (1901.10/1901.20/1901.90/2105/2106.90/2202.90/2309.90); citrus (0805/2009.11-2009.39) into juices; coffee 0901/2101; oils 1501-1508 and 1511-1515 (as materials); sugar 1701 into 1701-1703; Ch.17 into 1806.10; and generally non-originating materials in Chapters 1-24 goods unless classified in a different subheading than the good. (summary from 19 CFR 10.3018(b)).",
+      "textiles": {
+        "percent": 10,
+        "base": "total weight of the component that determines tariff classification (textile/apparel goods)",
+        "article": "Chapter 3 textile rules (article number not confirmed)",
+        "source": "19 CFR 10.3018(c)"
+      }
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 4.5",
+      "note": "Text says 'one or more of the Parties' (template wording) but only two Parties; 4.5.2 allows combining production in both territories."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://ustr.gov/sites/default/files/uploads/agreements/fta/colombia/asset_upload_file788_10154.pdf",
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-T",
+      "https://ustr.gov/trade-agreements/free-trade-agreements/colombia-tpa"
+    ]
+  },
+  {
+    "id": "korus",
+    "name": "United States-Korea Free Trade Agreement",
+    "shortName": "KORUS",
+    "parties": [
+      "United States",
+      "Korea"
+    ],
+    "inForce": "2012-03-15",
+    "textUrl": "https://ustr.gov/sites/default/files/KORUS%20-CHAPTER%20SIX-%20RULES%20OF%20ORIGIN%20AND%20ORIGIN%20PROCEDURES.pdf",
+    "originChapter": "Chapter 6 (Rules of Origin and Origin Procedures)",
+    "valueMethods": [
+      {
+        "name": "build-down",
+        "formula": "(AV - VNM) / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 6.2.1(a)",
+        "generalThreshold": null,
+        "note": "Thresholds per product in Annex 6-A (annex values not checked). VNM excludes indirect materials and self-produced materials."
+      },
+      {
+        "name": "build-up",
+        "formula": "VOM / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 6.2.1(b)",
+        "generalThreshold": null,
+        "note": "Thresholds per product in Annex 6-A. VOM excludes indirect materials."
+      },
+      {
+        "name": "net cost",
+        "formula": "(NC - VNM) / NC * 100",
+        "base": "net cost",
+        "article": "Art. 6.2.3",
+        "generalThreshold": null,
+        "note": "Optional alternative ('may') for automotive goods (fn. 2; 19 CFR 10.1015(d): 8407.31-8407.34, 8408.20, 8409, 8701-8708)."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "adjusted value of the good",
+      "article": "Art. 6.6.1",
+      "exclusions": "Annex 6-B: Ch.3 fish into Ch.3; Ch.4 dairy into Ch.4 and listed dairy preparations; Ch.7 vegetables into listed subheadings; rice 1006/Ch.11 rice products; citrus into juices; peaches/pears/apricots into 2008; Ch.15 into 1501-1508/1512/1514/1515; sugar; Ch.17 into 1806.10; Chapters 1-24 goods unless material in a different subheading (summary from 19 CFR 10.1018(b)). Textiles: Art. 6.6.2 defers to Art. 4.2.7.",
+      "textiles": {
+        "percent": 7,
+        "base": "total weight of the component that determines tariff classification (textile/apparel goods)",
+        "article": "Art. 4.2.7 (via Art. 6.6.2)",
+        "source": "19 CFR 10.1018(c)"
+      }
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 6.5",
+      "note": "Originating goods or materials of one Party count as originating in the other; 6.5.2 allows combining production in both territories."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://ustr.gov/sites/default/files/KORUS%20-CHAPTER%20SIX-%20RULES%20OF%20ORIGIN%20AND%20ORIGIN%20PROCEDURES.pdf",
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-R",
+      "https://ustr.gov/trade-agreements/free-trade-agreements/korus-fta"
+    ]
+  },
+  {
+    "id": "panamaTpa",
+    "name": "United States-Panama Trade Promotion Agreement",
+    "shortName": "Panama TPA",
+    "parties": [
+      "United States",
+      "Panama"
+    ],
+    "inForce": "2012-10-31",
+    "textUrl": "https://ustr.gov/sites/default/files/uploads/agreements/fta/panama/asset_upload_file565_10362.pdf",
+    "originChapter": "Chapter 4 (Rules of Origin and Origin Procedures)",
+    "valueMethods": [
+      {
+        "name": "build-down",
+        "formula": "(AV - VNM) / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 4.2.1(a)",
+        "generalThreshold": null,
+        "note": "Thresholds per product in Annex 4.1 (annex values not checked). VNM excludes self-produced materials."
+      },
+      {
+        "name": "build-up",
+        "formula": "VOM / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 4.2.1(b)",
+        "generalThreshold": null,
+        "note": "Thresholds per product in Annex 4.1."
+      },
+      {
+        "name": "net cost",
+        "formula": "(NC - VNM) / NC * 100",
+        "base": "net cost",
+        "article": "Art. 4.2.3",
+        "generalThreshold": null,
+        "note": "Optional alternative ('may') for automotive goods only: HS 8407.31-8407.34, 8408.20, 84.09, 87.01-87.08."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "adjusted value of the good",
+      "article": "Art. 4.6.1 (titled 'De Minimis Rule')",
+      "exclusions": "Annex 4.6: Chapter 4 dairy materials into Ch.4 goods and listed dairy preparations (1901.10/1901.20/1901.90/2105/2106.90/2202.90/2309.90); citrus (0805/2009.11-2009.39) into juices; coffee 0901/2101; rice 1006 into 1102/1103/1904.90; Ch.15 oils; sugar 1701 into 1701-1703; Ch.17 into 1806.10; and generally non-originating materials in Chapters 1-24 goods unless classified in a different subheading than the good. (summary from 19 CFR 10.2018(b)). Textiles: Art. 4.6.2 defers to Art. 3.25.7.",
+      "textiles": {
+        "percent": 10,
+        "base": "total weight of the component that determines tariff classification (textile/apparel goods)",
+        "article": "Art. 3.25.7 (via Art. 4.6.2)",
+        "source": "19 CFR 10.2018(c)"
+      }
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 4.5",
+      "note": "4.5.2 allows combining production in both territories."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://ustr.gov/sites/default/files/uploads/agreements/fta/panama/asset_upload_file565_10362.pdf",
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-S",
+      "https://ustr.gov/trade-agreements/free-trade-agreements/panama-tpa"
+    ]
+  },
+  {
+    "id": "peruTpa",
+    "name": "United States-Peru Trade Promotion Agreement",
+    "shortName": "PTPA",
+    "parties": [
+      "United States",
+      "Peru"
+    ],
+    "inForce": "2009-02-01",
+    "textUrl": "https://ustr.gov/sites/default/files/uploads/agreements/fta/peru/asset_upload_file242_9508.pdf",
+    "originChapter": "Chapter 4 (Rules of Origin and Origin Procedures)",
+    "valueMethods": [
+      {
+        "name": "build-down",
+        "formula": "(AV - VNM) / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 4.2.1(a)",
+        "generalThreshold": null,
+        "note": "Thresholds per product in Annex 4.1 (annex values not checked). VNM excludes self-produced materials."
+      },
+      {
+        "name": "build-up",
+        "formula": "VOM / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 4.2.1(b)",
+        "generalThreshold": null,
+        "note": "Thresholds per product in Annex 4.1."
+      },
+      {
+        "name": "net cost",
+        "formula": "(NC - VNM) / NC * 100",
+        "base": "net cost",
+        "article": "Art. 4.2.3",
+        "generalThreshold": null,
+        "note": "MANDATORY ('shall ... based solely on') for automotive goods only: HS 8407.31-8407.34, 8408.20, 84.09, 87.01-87.08 where Annex 4.1 specifies an RVC test. 19 CFR 10.915(d) agrees ('must')."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "adjusted value of the good",
+      "article": "Art. 4.6",
+      "exclusions": "Annex 4.6: Chapter 4 dairy materials into Ch.4 goods and listed dairy preparations (1901.10/1901.20/1901.90/2105/2106.90/2202.90/2309.90); citrus (0805/2009.11-2009.39) into juices; coffee 0901/2101; Ch.15 oils; sugar 1701 into 1701-1703; Ch.17 into 1806.10; and generally non-originating materials in Chapters 1-24 goods unless classified in a different subheading than the good. (summary from 19 CFR 10.918(b)).",
+      "textiles": {
+        "percent": 10,
+        "base": "total weight of the component that determines tariff classification (textile/apparel goods)",
+        "article": "Chapter 3 textile rules (article number not confirmed)",
+        "source": "19 CFR 10.918(c)"
+      }
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 4.5",
+      "note": "Text says 'one or more of the Parties' (template wording) but only two Parties; 4.5.2 allows combining production in both territories."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://ustr.gov/sites/default/files/uploads/agreements/fta/peru/asset_upload_file242_9508.pdf",
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-Q",
+      "https://ustr.gov/trade-agreements/free-trade-agreements/peru-tpa"
+    ]
+  },
+  {
+    "id": "singaporeFta",
+    "name": "United States-Singapore Free Trade Agreement",
+    "shortName": "USSFTA",
+    "parties": [
+      "United States",
+      "Singapore"
+    ],
+    "inForce": "2004-01-01",
+    "textUrl": "https://ustr.gov/sites/default/files/uploads/agreements/fta/singapore/asset_upload_file708_4036.pdf",
+    "originChapter": "Chapter 3 (Rules of Origin)",
+    "valueMethods": [
+      {
+        "name": "build-down",
+        "formula": "(AV - VNM) / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 3.5(a)",
+        "generalThreshold": null,
+        "note": "Thresholds per product in Annex 3A. Common pattern seen: 35% build-up or 45% build-down; also 30% and 55% build-up rules. No net cost method in the Agreement."
+      },
+      {
+        "name": "build-up",
+        "formula": "VOM / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 3.5(b)",
+        "generalThreshold": null,
+        "note": "Thresholds per product in Annex 3A (see build-down note). VOM includes self-produced originating materials."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "adjusted value of the good",
+      "article": "Art. 3.3.1",
+      "exclusions": "Art. 3.3.2: Ch.4 dairy/1901.90 into Ch.4 and listed dairy goods; citrus into juices (2009.11-2009.30); Ch.15 into 1501-1508/1512/1514/1515; sugar 1701; Ch.17/1805 into 1806.10; spirits 2203-2208 into 2207/2208; Chapters 1-21 goods unless material in a different subheading.",
+      "textiles": {
+        "percent": 7,
+        "base": "total weight of the component that determines tariff classification (textile/apparel goods)",
+        "article": "Art. 3.3.3",
+        "source": "19 CFR 10.533(c)"
+      }
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 3.4",
+      "note": "Also Art. 3.2 Integrated Sourcing Initiative: goods listed in Annex 3B (IT products) are originating when imported from the other Party regardless of where made."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://ustr.gov/sites/default/files/uploads/agreements/fta/singapore/asset_upload_file708_4036.pdf",
+      "https://ustr.gov/sites/default/files/uploads/agreements/fta/singapore/asset_upload_file597_4041.pdf",
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-I",
+      "https://ustr.gov/trade-agreements/free-trade-agreements/singapore-fta"
+    ]
+  }
+]
