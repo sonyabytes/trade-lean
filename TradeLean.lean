@@ -7,6 +7,8 @@ import TradeLean.Agreements.CETA
 import TradeLean.Canada
 import TradeLean.Canada.All
 import TradeLean.Canada.Facts
+import TradeLean.Mexico.All
+import TradeLean.Mexico.Facts
 import TradeLean.UnitedStates
 import TradeLean.Compare
 import TradeLean.Partners
