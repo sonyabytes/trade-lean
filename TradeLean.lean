@@ -11,6 +11,8 @@ import TradeLean.Mexico.All
 import TradeLean.Mexico.Facts
 import TradeLean.UnitedStates.All
 import TradeLean.UnitedStates.Facts
+import TradeLean.Germany.All
+import TradeLean.Germany.Facts
 import TradeLean.CrossCountry
 import TradeLean.UnitedStates
 import TradeLean.Compare
