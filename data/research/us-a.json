@@ -1,0 +1,279 @@
+[
+  {
+    "id": "ausfta",
+    "name": "United States–Australia Free Trade Agreement",
+    "shortName": "AUSFTA",
+    "parties": ["United States", "Australia"],
+    "inForce": "2005-01-01",
+    "textUrl": "https://ustr.gov/trade-agreements/free-trade-agreements/australian-fta/australia-fta-documents/chapter-05-rules-origi",
+    "originChapter": "Chapter 5 (Rules of Origin), Section A; product-specific rules in Annex 5-A; textiles in Chapter 4 / Annex 4-A",
+    "valueMethods": [
+      {
+        "name": "build-down",
+        "formula": "(AV - VNM) / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 5.4.1(a)",
+        "generalThreshold": null,
+        "note": "Applies only where Annex 5-A specifies an RVC. VNM excludes self-produced materials. Thresholds are set per product in Annex 5-A; the most common rule seen is 'not less than 35% build-up or 45% build-down'; some rules require 55% build-down. Same in 19 CFR 10.734(b)."
+      },
+      {
+        "name": "build-up",
+        "formula": "VOM / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 5.4.1(b)",
+        "generalThreshold": null,
+        "note": "VOM includes acquired or self-produced originating materials. Per-product thresholds in Annex 5-A (typically 35%; one rule seen at 50%). 19 CFR 10.734(c)."
+      },
+      {
+        "name": "net cost",
+        "formula": "(NC - VNM) / NC * 100",
+        "base": "net cost",
+        "article": "Art. 5.4.2 (averaging: Art. 5.4.3-5.4.4)",
+        "generalThreshold": null,
+        "note": "The only permitted method for automotive goods: HS 8407.31-.34, 8408.20, 84.09, 87.01-87.08. Annex 5-A rules using it were 'not less than 50 percent under the Net Cost method' (5 occurrences). 19 CFR 10.734(d). The treaty footnote 5-2 prints '8407.20'; 19 CFR reads 8408.20 (diesel engines)."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "adjusted value of the good",
+      "article": "Art. 5.2",
+      "exclusions": "Ch. 4 dairy and 1901.90 inputs into dairy goods; citrus/juice (0805, 2009); Ch. 15 oils; sugar (1701-1703); cocoa (1806.10); spirits (2207-2208); Ch. 1-21 goods unless the material is in a different subheading. For textiles Art. 4.2.6 applies instead.",
+      "note": "Textile/apparel de minimis (Art. 4.2.6; 19 CFR 10.732(c)): 7% by weight of the component that determines tariff classification; elastomeric yarns must be wholly formed in a Party. Non-originating materials under de minimis still count as VNM for any RVC."
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 5.3",
+      "note": "Originating materials of one Party used in the other Party count as originating there; production may be spread over one or more producers in one or both Parties. 19 CFR 10.733."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.worldtradelaw.net/fta/agreements/usausfta.pdf.download",
+      "https://ustr.gov/sites/default/files/ANNEX%205A%20AustraliaFTA.pdf",
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-L",
+      "https://www.cbp.gov/sites/default/files/assets/documents/2023-May/Side-by-Side%20Comparison%20of%20Trade%20Agreements%20and%20Selected%20Preferential%20Trade%20Legislation%20Programs.pdf"
+    ]
+  },
+  {
+    "id": "bhfta",
+    "name": "United States–Bahrain Free Trade Agreement",
+    "shortName": "BHFTA",
+    "parties": ["United States", "Bahrain"],
+    "inForce": "2006-08-01",
+    "textUrl": "https://ustr.gov/trade-agreements/free-trade-agreements/bahrain-fta/bahrain-fta-documents/bahrain-fta-final-text-cha-7",
+    "originChapter": "Chapter 4 (Rules of Origin); product-specific rules in Annex 4-A; textiles in Chapter 3 / Annex 3-A",
+    "valueMethods": [
+      {
+        "name": "35% value content (materials produced in the Parties + direct costs of processing)",
+        "formula": "(VOM + DCP) / AV * 100 >= 35",
+        "base": "appraised value at the time of entry",
+        "article": "Art. 4.1(b)",
+        "generalThreshold": 35,
+        "note": "Applies to goods that are a 'new or different article of commerce' (substantial transformation, Art. 4.2) and NOT covered by the product-specific rules in Annex 3-A or 4-A. VOM = value of materials produced in one or both Parties (Art. 4.5); DCP = direct costs of processing operations in one or both Parties (Art. 4.6). The formula is written by analogy with the Oman text's footnote; the Bahrain Chapter 4 PDF itself was not retrieved. Wording is confirmed via 19 CFR 10.810(b) and the CBP interim rule (72 FR 58511) describing Arts. 4.1-4.14."
+      }
+    ],
+    "deMinimis": {
+      "percent": 7,
+      "base": "weight of the component that determines tariff classification (textile/apparel goods only)",
+      "article": "Art. 3.2.6",
+      "exclusions": "Elastomeric yarns in that component must be wholly formed in a Party",
+      "note": "No general value-based de minimis: CBP's side-by-side lists 'No' for non-textile de minimis. The 7% rule only covers textile/apparel goods. 19 CFR 10.811(a)."
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 4.4",
+      "note": "Originating goods/materials of one Party incorporated in the other count as originating there; production by one or more producers in one or both Parties. 19 CFR 10.812."
+    },
+    "confidence": "medium",
+    "sources": [
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-N",
+      "https://www.govinfo.gov/content/pkg/FR-2007-10-16/html/07-5062.htm",
+      "https://www.ustr.gov/sites/default/files/uploads/agreements/fta/bahrain/asset_upload_file351_6272.pdf",
+      "https://www.cbp.gov/sites/default/files/assets/documents/2023-May/Side-by-Side%20Comparison%20of%20Trade%20Agreements%20and%20Selected%20Preferential%20Trade%20Legislation%20Programs.pdf"
+    ]
+  },
+  {
+    "id": "clfta",
+    "name": "United States–Chile Free Trade Agreement",
+    "shortName": "CLFTA",
+    "parties": ["United States", "Chile"],
+    "inForce": "2004-01-01",
+    "textUrl": "https://ustr.gov/trade-agreements/free-trade-agreements/chile-fta/chile-fta-documents/roo-text",
+    "originChapter": "Chapter 4 (Rules of Origin and Origin Procedures), Section A; product-specific rules in Annex 4.1",
+    "valueMethods": [
+      {
+        "name": "build-down",
+        "formula": "(AV - VNM) / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 4.2(a)",
+        "generalThreshold": null,
+        "note": "Applies only where Annex 4.1 specifies an RVC test. Thresholds are set per product in Annex 4.1 (GN 26(n) HTSUS); annex values were not checked. 19 CFR 10.454(a)."
+      },
+      {
+        "name": "build-up",
+        "formula": "VOM / AV * 100",
+        "base": "adjusted value",
+        "article": "Art. 4.2(b)",
+        "generalThreshold": null,
+        "note": "The claimant chooses build-down or build-up. No net-cost method in this agreement. 19 CFR 10.454(b)."
+      }
+    ],
+    "deMinimis": {
+      "percent": 10,
+      "base": "adjusted value of the good",
+      "article": "Art. 4.7",
+      "exclusions": "Ch. 4 dairy and milk-solid preparations into dairy goods; citrus/juice (0805, 2009); Ch. 15 oils; sugar (1701-1703); cocoa (1806.10); spirits (2207-2208); Ch. 1-21 goods unless the material is in a different subheading. For textiles (Ch. 50-63) Art. 3.20(6) applies instead.",
+      "note": "Textile de minimis (Art. 3.20(6), cross-referenced in Art. 4.7.3; 19 CFR 10.459(c)): 7% by weight of the component that determines classification; elastomeric yarns must be wholly formed in a Party. Only the cross-reference to Art. 3.20(6) was seen, not that article's own text."
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 4.6",
+      "note": "Originating goods/materials of a Party incorporated in the other count as originating there; production by one or more producers. 19 CFR 10.458."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.trade.gov/sites/default/files/2023-09/04.roos_.pdf",
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-H",
+      "https://www.cbp.gov/sites/default/files/assets/documents/2023-May/Side-by-Side%20Comparison%20of%20Trade%20Agreements%20and%20Selected%20Preferential%20Trade%20Legislation%20Programs.pdf"
+    ]
+  },
+  {
+    "id": "ilfta",
+    "name": "Agreement on the Establishment of a Free Trade Area between the Government of Israel and the Government of the United States of America",
+    "shortName": "ILFTA",
+    "parties": ["United States", "Israel"],
+    "inForce": "1985-08-19",
+    "textUrl": "https://ustr.gov/sites/default/files/files/agreements/FTA/israel/Israel%20FTA.pdf",
+    "originChapter": "Annex 3 (Rules of Origin), via Art. 2.3",
+    "valueMethods": [
+      {
+        "name": "35% value content (cost or value of materials produced in the exporting Party + direct costs of processing)",
+        "formula": "(CVM + DCP) / AV * 100 >= 35",
+        "base": "appraised value of the article at the time it is entered into the other Party",
+        "article": "Annex 3, para. 1(c) (materials: para. 6; direct costs of processing: para. 7)",
+        "generalThreshold": 35,
+        "note": "The article must also be wholly the growth, product or manufacture of a Party, or a new or different article of commerce (substantial transformation, para. 4), and must be imported directly. Simple combining/packaging or dilution do not count (para. 2). There is no product-specific-rules annex."
+      }
+    ],
+    "deMinimis": null,
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Annex 3, para. 5",
+      "note": "Materials from the other Party (e.g. US materials in an Israeli good) may count toward the 35% only up to 15% of the appraised value. They must themselves be products of that Party under the origin criteria. This is partial (capped) bilateral cumulation."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://ustr.gov/sites/default/files/files/agreements/FTA/israel/Israel%20FTA.pdf",
+      "https://trade.gov/sites/default/files/2023-09/Israel%20Annex%203.pdf",
+      "https://www.cbp.gov/sites/default/files/assets/documents/2023-May/Side-by-Side%20Comparison%20of%20Trade%20Agreements%20and%20Selected%20Preferential%20Trade%20Legislation%20Programs.pdf"
+    ],
+    "note": "inForce is the date printed on the USTR text ('Entered into Force August 19, 1985'). CBP's side-by-side gives the implementation date as September 1, 1985. De minimis is null: Annex 3 has no de minimis provision, and CBP lists 'No' for Israel."
+  },
+  {
+    "id": "jofta",
+    "name": "Agreement between the United States of America and the Hashemite Kingdom of Jordan on the Establishment of a Free Trade Area",
+    "shortName": "JOFTA",
+    "parties": ["United States", "Jordan"],
+    "inForce": "2001-12-17",
+    "textUrl": "https://www.trade.gov/sites/default/files/2023-09/Annex%202.2.pdf",
+    "originChapter": "Annex 2.2 (Rules of Origin)",
+    "valueMethods": [
+      {
+        "name": "35% value content (cost or value of materials produced in the exporting Party + direct costs of processing)",
+        "formula": "(CVM + DCP) / AV * 100 >= 35",
+        "base": "appraised value of the article at the time it is entered into the other Party",
+        "article": "Annex 2.2, para. 1(c) (materials: para. 6; direct costs of processing: para. 7)",
+        "generalThreshold": 35,
+        "note": "The good must also be wholly obtained or a new or different article of commerce (substantial transformation, para. 4), and must be imported directly (para. 8). Simple combining/packaging or dilution do not count (para. 2). US implementation: 19 CFR 10.709-10.710. Textile origin in the US follows 19 CFR 102.21 (19 CFR 10.709(c))."
+      }
+    ],
+    "deMinimis": null,
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Annex 2.2, para. 5",
+      "note": "Materials that are products of the other Party may count toward the 35% only up to 15% of the appraised value (capped bilateral cumulation). 19 CFR 10.710(b)."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.trade.gov/sites/default/files/2023-09/Annex%202.2.pdf",
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-K",
+      "https://www.cbp.gov/sites/default/files/assets/documents/2023-May/Side-by-Side%20Comparison%20of%20Trade%20Agreements%20and%20Selected%20Preferential%20Trade%20Legislation%20Programs.pdf"
+    ],
+    "note": "De minimis is null: Annex 2.2 has no de minimis provision, and CBP lists 'No' for Jordan. inForce is CBP's implementation date (signed 2000-10-24 per 19 CFR 10.701)."
+  },
+  {
+    "id": "mafta",
+    "name": "United States–Morocco Free Trade Agreement",
+    "shortName": "MAFTA",
+    "parties": ["United States", "Morocco"],
+    "inForce": "2006-01-01",
+    "textUrl": "https://www.trade.gov/sites/default/files/2023-09/m5.pdf",
+    "originChapter": "Chapter 5 (Rules of Origin); product-specific rules in Annex 5-A; textiles in Chapter 4 / Annex 4-A",
+    "valueMethods": [
+      {
+        "name": "35% value content (materials produced in the Parties + direct costs of processing)",
+        "formula": "(VOM + DCP) / AV * 100 >= 35",
+        "base": "appraised value at the time the good is imported into the territory of a Party",
+        "article": "Art. 5.1(b) (materials: Art. 5.5; direct costs of processing: Art. 5.6)",
+        "generalThreshold": 35,
+        "note": "Applies to goods that are a new or different article of commerce (Art. 5.2) and NOT covered by the rules in Annex 4-A or 5-A. Goods covered by those annexes follow the annex rules instead (Art. 5.1(c)). The formula is written by analogy with Oman's footnote; Morocco's text states it in words only. 19 CFR 10.770(b)."
+      }
+    ],
+    "deMinimis": {
+      "percent": 7,
+      "base": "weight of the component that determines tariff classification (textile/apparel goods only)",
+      "article": "Art. 4.3.7",
+      "exclusions": "Elastomeric yarns in that component must be wholly formed in a Party",
+      "note": "No general value-based de minimis: CBP's side-by-side lists 'No' for non-textile de minimis. The 7% rule only covers textile/apparel goods. 19 CFR 10.771(a)."
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 5.4",
+      "note": "Materials and direct processing costs from either Party count without limit toward the 35% (Art. 5.4.1). Originating goods/materials of one Party count as originating in the other (Art. 5.4.2). Art. 5.13 only commits the Parties to future talks on regional cumulation; it is not operative."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.trade.gov/sites/default/files/2023-09/m5.pdf",
+      "https://www.trade.gov/sites/default/files/2023-09/m4.pdf",
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-M",
+      "https://www.cbp.gov/sites/default/files/assets/documents/2023-May/Side-by-Side%20Comparison%20of%20Trade%20Agreements%20and%20Selected%20Preferential%20Trade%20Legislation%20Programs.pdf"
+    ]
+  },
+  {
+    "id": "omfta",
+    "name": "United States–Oman Free Trade Agreement",
+    "shortName": "OMFTA",
+    "parties": ["United States", "Oman"],
+    "inForce": "2009-01-01",
+    "textUrl": "https://www.trade.gov/sites/default/files/2023-09/oman4.pdf",
+    "originChapter": "Chapter 4 (Rules of Origin); product-specific rules in Annex 4-A; textiles in Chapter 3 / Annex 3-A",
+    "valueMethods": [
+      {
+        "name": "35% value content (materials produced in the Parties + direct costs of processing)",
+        "formula": "(VOM + DCP) / AV * 100 >= 35",
+        "base": "appraised value at the time the good is imported into the territory of a Party",
+        "article": "Art. 4.1(b) and footnote 1 (materials: Art. 4.5; direct costs of processing: Art. 4.6)",
+        "generalThreshold": 35,
+        "note": "The formula is stated verbatim in footnote 1: 'VOM + DCP x 100 / AV', where AV = appraised value. Applies to goods that are a new or different article of commerce (Art. 4.2) and NOT covered by Annex 3-A or 4-A; annex goods follow the annex rules instead (Art. 4.1(c)). 19 CFR 10.873(b)."
+      }
+    ],
+    "deMinimis": {
+      "percent": 7,
+      "base": "weight of the component that determines tariff classification (textile/apparel goods only)",
+      "article": "Art. 3.2.6",
+      "exclusions": "Elastomeric yarns in that component must be wholly formed in a Party",
+      "note": "No general value-based de minimis: CBP's side-by-side lists 'No' for non-textile de minimis. The 7% rule only covers textile/apparel goods. 19 CFR 10.874(a)."
+    },
+    "cumulation": {
+      "type": "bilateral",
+      "article": "Art. 4.4",
+      "note": "Materials and direct processing costs from either Party count without limit toward the 35% (Art. 4.4.1). Originating goods/materials of one Party count as originating in the other (Art. 4.4.2). Art. 4.13 is only an 'endeavor' to build a regional cumulation regime with Middle East FTA partners; it is not operative."
+    },
+    "confidence": "high",
+    "sources": [
+      "https://www.trade.gov/sites/default/files/2023-09/oman4.pdf",
+      "https://www.trade.gov/sites/default/files/2023-09/oman3.pdf",
+      "https://www.ecfr.gov/current/title-19/chapter-I/part-10/subpart-P",
+      "https://www.cbp.gov/sites/default/files/assets/documents/2023-May/Side-by-Side%20Comparison%20of%20Trade%20Agreements%20and%20Selected%20Preferential%20Trade%20Legislation%20Programs.pdf"
+    ]
+  }
+]
