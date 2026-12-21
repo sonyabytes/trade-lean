@@ -18,6 +18,7 @@ Build: `lake build`. If it compiles, every theorem below is checked.
 | `TradeLean/Mexico/` | All 186 public Mexican trade instruments, generated from `data/mexico/agreements.json`, plus `Facts.lean` |
 | `TradeLean/UnitedStates/` | All 533 public US trade instruments, generated from `data/united-states/agreements.json`, plus `Facts.lean` |
 | `TradeLean/Germany/` | Germany's own 238 instruments (mostly BITs; EU-level deals are in the EU map), from `data/germany/agreements.json`, plus `Facts.lean` |
+| `TradeLean/France/` | France's own 917 instruments (BITs, commerce and establishment treaties, bilateral trade and cooperation agreements; EU-level deals are in the EU map), from `data/france/agreements.json`, plus `Facts.lean` |
 | `TradeLean/CrossCountry.lean` | Checks that separate country runs read shared agreements (USMCA, TRIPS, DSU) the same way |
 | `data/research/` | Research notes behind every record, with source URLs |
 
