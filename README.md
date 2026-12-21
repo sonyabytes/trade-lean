@@ -19,7 +19,9 @@ Build: `lake build`. If it compiles, every theorem below is checked.
 | `TradeLean/UnitedStates/` | All 533 public US trade instruments, generated from `data/united-states/agreements.json`, plus `Facts.lean` |
 | `TradeLean/Germany/` | Germany's own 238 instruments (mostly BITs; EU-level deals are in the EU map), from `data/germany/agreements.json`, plus `Facts.lean` |
 | `TradeLean/France/` | France's own 917 instruments (BITs, commerce and establishment treaties, bilateral trade and cooperation agreements; EU-level deals are in the EU map), from `data/france/agreements.json`, plus `Facts.lean` |
-| `TradeLean/CrossCountry.lean` | Checks that separate country runs read shared agreements (USMCA, TRIPS, DSU) the same way |
+| `TradeLean/UnitedKingdom/` | The UK's 313 instruments (post-Brexit FTAs, BITs, WTO, Common Frameworks), from `data/united-kingdom/agreements.json`, plus `Facts.lean` |
+| `TradeLean/EuropeanUnion/` | The EU's 408 instruments (FTAs, association agreements, WTO, sectoral deals, its own treaties), from `data/european-union/agreements.json`, plus `Facts.lean` |
+| `TradeLean/CrossCountry.lean` | Checks that separate country runs read shared agreements (USMCA, CETA, the EU–UK agreement, TRIPS, DSU) the same way |
 | `data/research/` | Research notes behind every record, with source URLs |
 
 Each `Agreement` record stores the value tests the agreement allows, its de minimis allowance, and how it cumulates inputs from other members. Every field cites its article in the official text.

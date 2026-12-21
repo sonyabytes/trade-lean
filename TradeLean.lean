@@ -15,6 +15,10 @@ import TradeLean.Germany.All
 import TradeLean.Germany.Facts
 import TradeLean.France.All
 import TradeLean.France.Facts
+import TradeLean.UnitedKingdom.All
+import TradeLean.UnitedKingdom.Facts
+import TradeLean.EuropeanUnion.All
+import TradeLean.EuropeanUnion.Facts
 import TradeLean.CrossCountry
 import TradeLean.UnitedStates
 import TradeLean.Compare
